@@ -105,7 +105,7 @@ The interface follows your desktop language: **German**, **English** (default), 
 
 ## Status and maintenance
 
-The monitor has been in daily production use since October 2026 as the telemetry display of a working AI workstation. It is developed and maintained by [Michael Logies](https://github.com/Michael-Logies) in close collaboration with AI coding agents — this README was drafted with the help of Qwen Code. Provided **as-is**: bug reports are welcome and handled on a best-effort basis, but there is no formal support.
+The monitor has been in daily production use since October 2026 as the telemetry display of a working AI workstation. It is developed and maintained by [Michael Logies](https://github.com/Michael-Logies) in close collaboration with AI coding agents — this README was drafted with the help of Qwen Code. Provided **as-is**: bug reports are welcome and handled on a best-effort basis, but there is no formal support. Questions belong in [Discussions](https://github.com/Michael-Logies/llm-monitor-for-qwen-code/discussions) (Q&A, show-and-tell), bug reports in [Issues](https://github.com/Michael-Logies/llm-monitor-for-qwen-code/issues).
 
 ## The bigger picture
 
